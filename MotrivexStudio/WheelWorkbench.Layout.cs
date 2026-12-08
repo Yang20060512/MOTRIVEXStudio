@@ -59,7 +59,7 @@ public partial class WheelWorkbench
         var workspace = BuildWorkspace();
         workspace.Dock = DockStyle.Top;
         // 高 DPI 或矮屏时保留表格和趋势图的可用高度。
-        void FitWorkspace() => workspace.Height = Math.Max(scroll.ClientSize.Height, LogicalToDeviceUnits(565));
+        void FitWorkspace() => workspace.Height = Math.Max(scroll.ClientSize.Height, LogicalToDeviceUnits(650));
         scroll.ClientSizeChanged += (_, _) => FitWorkspace();
         DpiChanged += (_, _) => BeginInvoke(FitWorkspace);
         scroll.Controls.Add(workspace);
