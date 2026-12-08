@@ -1,0 +1,11 @@
+[
+  {
+    "Node": 1,
+    "Name": "舵轮轴 1",
+    "PulsesPerTurn": 0,
+    "MaxRpm": 0,
+    "TravelLimit": 0,
+    "PositionRpm": 0,
+    "Encoder": 0
+  }
+]
