@@ -9,7 +9,7 @@ public partial class WheelWorkbench
     readonly NumericUpDown device = new() { Maximum = 15, Width = 65, AccessibleName = "设备索引" };
     readonly NumericUpDown channel = new() { Maximum = 1, Width = 57, AccessibleName = "CAN 通道" };
     readonly ComboBox rate = new() { DropDownStyle = ComboBoxStyle.DropDownList, Width = 86, AccessibleName = "波特率 (kbps)" };
-    readonly CheckBox permit = new PermissionCheckBox() { Text = "允许发送运行指令", AutoSize = true, ForeColor = StudioTheme.Warning };
+    readonly CheckBox permit = new PermissionCheckBox() { Text = "允许发送运行指令", AccessibleName = "允许发送运行指令", AutoSize = true, ForeColor = StudioTheme.Warning };
     readonly CheckBox focusTrend = new() { Text = "只看当前站点", AutoSize = true };
     readonly Label connectionState = StudioTheme.Label("未连接 · 发送运行命令前需确认", StudioTheme.Muted);
     readonly Label onlineValue = StudioTheme.Label("0");
